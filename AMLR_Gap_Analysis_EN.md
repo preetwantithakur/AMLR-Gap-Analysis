@@ -190,7 +190,6 @@ The ratings are my own judgement for a small regional bank.
 - AMLA standards and guidelines are not all final.
 - The GwG references were checked against the official version of 22 December 2026. The changes made by the ZFG from 1 January 2027 are not included in that version.
 - How Art. 33 and the 5-year maximum in Art. 26(2) work together is my own reading. The final AMLA standards may clarify it.
-- I checked Art. 20(1)(d), Art. 69(1) and Art. 77 in the original text. For the other AMLR articles I used published article summaries.
 - Not covered: politically exposed persons, high-risk third countries, crypto, group rules, fines.
 
 ## 7. Sources
