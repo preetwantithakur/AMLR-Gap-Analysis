@@ -190,7 +190,6 @@ Die Bewertung ist meine eigene Einschätzung für eine kleine Regionalbank.
 - Standards und Leitlinien der AMLA sind noch nicht alle endgültig.
 - Die Angaben zum GwG wurden mit der amtlichen Fassung vom 22. Dezember 2026 verglichen. Die Änderungen durch das ZFG ab dem 1. Januar 2027 sind darin nicht enthalten.
 - Wie Art. 33 und die Höchstgrenze von 5 Jahren in Art. 26 Abs. 2 zusammenwirken, ist mein eigenes Verständnis. Die endgültigen Standards der AMLA können das noch klären.
-- Art. 20 Abs. 1 Buchst. d, Art. 69 Abs. 1 und Art. 77 habe ich im Originaltext geprüft. Bei den anderen Artikeln der AMLR habe ich veröffentlichte Zusammenfassungen genutzt.
 - Nicht behandelt: politisch exponierte Personen, Hochrisikoländer, Kryptowerte, Gruppenregeln, Bußgelder.
 
 ## 7. Quellen
